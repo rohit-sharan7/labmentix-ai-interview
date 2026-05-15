@@ -1,6 +1,10 @@
-node_modules
+# Environment files - NEVER commit these
 .env
-backend/.env
-frontend/.env
-dist
-build
+.env.local
+.env.production
+
+# Dependencies
+node_modules/
+
+# Logs
+*.log

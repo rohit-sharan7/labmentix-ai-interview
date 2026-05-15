@@ -12,7 +12,7 @@ An AI-powered interview prep platform featuring LeetCode-style coding challenges
 | Backend  | Node.js + Express (ESM)                 |
 | AI       | Groq API (llama-3.3-70b-versatile)      |
 | Styling  | Custom CSS (no framework)               |
-| Deploy   | Docker + Docker Compose / Vercel+Railway|
+| Deploy   | Vercel+Railway                          |
 
 ---
 
@@ -53,9 +53,9 @@ npm run dev
 labmentix/
 ├── backend/
 │   ├── src/
-│   │   ├── index.js          # Express server entry
+│   │   ├── index.js          
 │   │   └── routes/
-│   │       └── evaluate.js   # AI evaluation endpoint
+│   │       └── evaluate.js  ]
 │   ├── .env.example
 │   ├── Dockerfile
 │   └── package.json
@@ -131,7 +131,6 @@ docker compose up --build -d
 
 ### `POST /api/evaluate`
 
-**Request body:**
 ```json
 {
   "type": "leetcode" | "aptitude" | "interview",

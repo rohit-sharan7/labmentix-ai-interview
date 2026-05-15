@@ -102,7 +102,7 @@ export default function Landing({ onStart }) {
         </div>
       </div>
 
-      <footer>© 2025 Labmentix · AI Interview &amp; Assessment Platform</footer>
+      <footer>© 2026 Labmentix · AI Interview &amp; Assessment Platform</footer>
     </div>
   )
 }
